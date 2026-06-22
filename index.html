@@ -3,115 +3,220 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nahn Dinh | Logistics & Creative Portfolio</title>
+  <meta name="description" content="Portfolio cá nhân của Nahn Dinh - Logistics Student, Video Editor và Photographer." />
+  <title>Nahn Dinh | Logistics Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="hero">
-    <nav>
-      <div class="logo">NAHN<span>.</span></div>
-      <div class="nav-links">
+  <div class="noise"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav glass">
+      <a class="brand" href="#top" aria-label="Nahn Dinh home">NAHN<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
+      <div class="nav-menu" id="navMenu">
         <a href="#about">Giới thiệu</a>
+        <a href="#timeline">Timeline</a>
         <a href="#logistics">Logistics</a>
+        <a href="#ielts">IELTS</a>
         <a href="#creative">Creative</a>
         <a href="#contact">Liên hệ</a>
       </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Đổi giao diện">🌙</button>
     </nav>
-
-    <div class="hero-content">
-      <p class="tag">Logistics Student • Video Editor • Photographer</p>
-      <h1>Xin chào, tôi là <span>Nahn Dinh</span></h1>
-      <p>
-        Một sinh viên đang theo đuổi ngành logistics, thích học tiếng Anh,
-        làm video, nhiếp ảnh và xây dựng phiên bản tốt hơn của bản thân mỗi ngày.
-      </p>
-      <div class="buttons">
-        <a href="#logistics" class="btn primary">Xem lĩnh vực của tôi</a>
-        <a href="#contact" class="btn secondary">Liên hệ</a>
-      </div>
-    </div>
   </header>
 
   <main>
-    <section id="about" class="section">
-      <div class="section-title">
-        <p>ABOUT ME</p>
-        <h2>Tôi đang xây dựng tương lai của mình</h2>
-      </div>
-      <div class="about-grid">
-        <div class="card large">
-          <h3>Con người tôi</h3>
-          <p>
-            Tôi là một người khá lowkey, nhưng luôn muốn thay đổi để tự tin hơn,
-            nói nhiều hơn và làm được nhiều việc hơn. Tôi thích học những thứ thực tế
-            có thể áp dụng vào công việc và cuộc sống.
+    <section class="hero section-padding">
+      <div class="hero-bg"></div>
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <div class="pill">Logistics Student • Video Editor • Photographer</div>
+          <h1>Xin chào, tôi là <span>Nahn Dinh</span></h1>
+          <p class="hero-text">
+            Tôi đang xây dựng một hồ sơ cá nhân kết hợp giữa logistics, tiếng Anh,
+            nhiếp ảnh và video editing - để sẵn sàng hơn cho công việc, thực tập và những cơ hội mới.
           </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#logistics">Xem Portfolio</a>
+            <a class="btn btn-ghost" href="Nahn_Dinh_CV.pdf" download>Tải CV PDF</a>
+          </div>
         </div>
-        <div class="card">
-          <h3>Mục tiêu</h3>
-          <p>Có công việc ổn định trong ngành logistics và phát triển thêm kỹ năng sáng tạo.</p>
+
+        <aside class="hero-card glass reveal delay-1">
+          <div class="profile-orb">ND</div>
+          <p class="card-label">Current Focus</p>
+          <h2>Logistics + English + Creative Skills</h2>
+          <div class="mini-stats">
+            <div>
+              <strong>4</strong>
+              <span>Project ideas</span>
+            </div>
+            <div>
+              <strong>7.0</strong>
+              <span>IELTS target</span>
+            </div>
+            <div>
+              <strong>2026</strong>
+              <span>Growth year</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section-padding">
+      <div class="container two-col">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ABOUT ME</p>
+          <h2>Một sinh viên logistics đang nâng cấp bản thân từng ngày.</h2>
         </div>
-        <div class="card">
-          <h3>Kỹ năng đang học</h3>
-          <p>Logistics, xuất nhập khẩu, tiếng Anh IELTS, quay dựng video và nhiếp ảnh.</p>
+        <div class="about-panel glass reveal delay-1">
+          <p>
+            Tôi là người khá lowkey, nhưng đang rèn luyện để giao tiếp tự tin hơn, học tốt hơn
+            và làm được nhiều việc hơn. Website này là nơi tôi gom lại hành trình học tập,
+            dự án logistics, kỹ năng tiếng Anh và sản phẩm sáng tạo cá nhân.
+          </p>
+          <div class="skill-chips">
+            <span>Import - Export</span>
+            <span>Distribution</span>
+            <span>IELTS Speaking</span>
+            <span>Video Editing</span>
+            <span>Photography</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="logistics" class="section dark">
-      <div class="section-title">
-        <p>LOGISTICS</p>
-        <h2>Định hướng nghề nghiệp</h2>
-      </div>
-      <div class="timeline">
-        <div class="step">
-          <span>01</span>
-          <h3>Import & Export</h3>
-          <p>Hiểu chứng từ, quy trình giao nhận, vận đơn, D/O, Arrival Notice, EIR và hải quan.</p>
+    <section id="timeline" class="section-padding timeline-section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">STUDY ROADMAP</p>
+          <h2>Timeline học tập và phát triển</h2>
         </div>
-        <div class="step">
-          <span>02</span>
-          <h3>Distribution Management</h3>
-          <p>Nghiên cứu mô hình phân phối, last-mile delivery và pickup point tại Việt Nam.</p>
-        </div>
-        <div class="step">
-          <span>03</span>
-          <h3>Career Goal</h3>
-          <p>Trở thành nhân sự logistics có tư duy hệ thống, giao tiếp tốt và làm việc chuyên nghiệp.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="creative" class="section">
-      <div class="section-title">
-        <p>CREATIVE SIDE</p>
-        <h2>Không chỉ logistics</h2>
-      </div>
-      <div class="creative-grid">
-        <div class="project">
-          <h3>Video Editing</h3>
-          <p>Thích dựng video ngắn, màu sắc hiện đại, bắt trend nhưng vẫn có chất riêng.</p>
-        </div>
-        <div class="project">
-          <h3>Photography</h3>
-          <p>Quan tâm đến bố cục, ánh sáng, màu ảnh và cách kể chuyện bằng hình ảnh.</p>
-        </div>
-        <div class="project">
-          <h3>English Learning</h3>
-          <p>Đang luyện IELTS Speaking để giao tiếp tự nhiên và mở rộng cơ hội nghề nghiệp.</p>
+        <div class="timeline">
+          <article class="timeline-item glass reveal">
+            <span>01</span>
+            <h3>Năm 3 đại học</h3>
+            <p>Tập trung nền tảng logistics, chứng từ xuất nhập khẩu, quản trị phân phối và tư duy nghề nghiệp.</p>
+          </article>
+          <article class="timeline-item glass reveal delay-1">
+            <span>02</span>
+            <h3>IELTS & giao tiếp</h3>
+            <p>Luyện Speaking theo hướng tự nhiên, nói rõ ý, dùng từ vựng thực tế và phản xạ tốt hơn.</p>
+          </article>
+          <article class="timeline-item glass reveal delay-2">
+            <span>03</span>
+            <h3>Portfolio cá nhân</h3>
+            <p>Đưa dự án logistics, ảnh, video và CV lên cùng một nơi để tạo ấn tượng chuyên nghiệp.</p>
+          </article>
+          <article class="timeline-item glass reveal delay-3">
+            <span>04</span>
+            <h3>Thực tập / công việc</h3>
+            <p>Hướng tới vị trí ổn định trong ngành logistics với kỹ năng thực tế và khả năng giao tiếp tốt.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <h2>Hãy kết nối với tôi</h2>
-      <p>Email: dinhnahn@gmail.com</p>
-      <p>Portfolio này có thể dùng để giới thiệu bản thân, nộp CV hoặc phát triển thành website cá nhân thật.</p>
+    <section id="logistics" class="section-padding">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">LOGISTICS PORTFOLIO</p>
+          <h2>Dự án và chủ đề tôi đang theo đuổi</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-icon">📦</div>
+            <p class="project-tag">Last-mile Delivery</p>
+            <h3>Pickup Point tại Việt Nam</h3>
+            <p>Phân tích mô hình điểm nhận hàng như một giải pháp bổ trợ cho bài toán giao hàng chặng cuối.</p>
+          </article>
+          <article class="project-card reveal delay-1">
+            <div class="project-icon">🏪</div>
+            <p class="project-tag">Distribution</p>
+            <h3>WinCommerce / WinMart</h3>
+            <p>Tìm hiểu mô hình phân phối, mạng lưới bán lẻ và vai trò của cửa hàng trong logistics đô thị.</p>
+          </article>
+          <article class="project-card reveal delay-2">
+            <div class="project-icon">🚢</div>
+            <p class="project-tag">Import - Export</p>
+            <h3>Chứng từ XNK</h3>
+            <p>Nghiên cứu B/L, D/O, Arrival Notice, EIR, AWB, Commercial Invoice và quy trình nhận hàng.</p>
+          </article>
+          <article class="project-card reveal delay-3">
+            <div class="project-icon">📊</div>
+            <p class="project-tag">Case Study</p>
+            <h3>Metro Cash & Carry Việt Nam</h3>
+            <p>Phân tích câu chuyện phát triển, chuyển đổi và bài học phân phối trong thị trường Việt Nam.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ielts" class="section-padding progress-section">
+      <div class="container two-col">
+        <div class="section-heading reveal">
+          <p class="eyebrow">IELTS PROGRESS</p>
+          <h2>Mục tiêu tiếng Anh để mở rộng cơ hội nghề nghiệp.</h2>
+          <p class="muted">Các thanh tiến độ là mục tiêu cá nhân, bạn có thể chỉnh số phần trăm trong file HTML.</p>
+        </div>
+        <div class="progress-card glass reveal delay-1">
+          <div class="progress-row">
+            <div><strong>Speaking</strong><span>Natural response & fluency</span></div>
+            <em>65%</em>
+            <div class="bar"><i style="--w:65%"></i></div>
+          </div>
+          <div class="progress-row">
+            <div><strong>Vocabulary</strong><span>Logistics + daily topics</span></div>
+            <em>58%</em>
+            <div class="bar"><i style="--w:58%"></i></div>
+          </div>
+          <div class="progress-row">
+            <div><strong>Confidence</strong><span>Speak more, think faster</span></div>
+            <em>55%</em>
+            <div class="bar"><i style="--w:55%"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="creative" class="section-padding">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">CREATIVE GALLERY</p>
+          <h2>Mặt sáng tạo của tôi</h2>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card photo-1 reveal"><span>Photography</span><h3>Street & Travel</h3></article>
+          <article class="gallery-card photo-2 reveal delay-1"><span>Video Editing</span><h3>Short-form Content</h3></article>
+          <article class="gallery-card photo-3 reveal delay-2"><span>Food Video</span><h3>Cooking Setup</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-padding contact-section">
+      <div class="container contact-card glass reveal">
+        <p class="eyebrow">CONTACT</p>
+        <h2>Hãy kết nối với tôi.</h2>
+        <p>Website này có thể dùng như hồ sơ cá nhân khi nộp CV, xin thực tập logistics hoặc giới thiệu sản phẩm sáng tạo.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:dinhnahn@gmail.com">Gửi Email</a>
+          <a class="btn btn-ghost" href="Nahn_Dinh_CV.pdf" download>Tải CV</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Nahn Dinh. Designed with ambition and discipline.</p>
+  <footer class="footer">
+    <p>© 2026 Nahn Dinh. Built for logistics, creativity and growth.</p>
+    <a href="#top">Back to top ↑</a>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
